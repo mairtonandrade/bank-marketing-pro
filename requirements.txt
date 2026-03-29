@@ -1,0 +1,12 @@
+# Python 3.9+ (Docker usa 3.9-slim). Em 3.13 use numpy>=2.
+fastapi>=0.109.0,<0.116
+uvicorn[standard]>=0.27.0,<0.32
+pydantic>=2.6.0,<3
+scikit-learn>=1.4.0,<1.6
+pandas>=2.0.0,<3
+numpy>=1.26.0,<3
+joblib>=1.3.0,<2
+ucimlrepo>=0.0.7
+pytest>=8.0.0,<9
+httpx>=0.27.0,<0.29
+scipy>=1.11.0,<2
